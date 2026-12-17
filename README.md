@@ -176,6 +176,6 @@ I'm actively looking for **internships**, **entry-level roles**, **freelance pro
 |---|---|
 | **Gmail** | <a href="mailto:saqlainghulam78@gmail.com" target="_blank" rel="noopener noreferrer">saqlainghulam78@gmail.com</a> |
 | **LinkedIn** | <a href="https://www.linkedin.com/in/ghulam-saqlain13sep/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ghulam-saqlain13sep</a> |
-| **Portfolio** | <a href="https://ghulamsaqlain13.github.io/saqlain-portfolio/" target="_blank" rel="noopener noreferrer">ghulamsaqlain13.github.io/saqlain-portfolio</a> |
+| **Portfolio** | <a href="https://ghulam-saqlain-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">ghulamsaqlain13.github.io/saqlain-portfolio</a> |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=120&section=footer" width="100%"/>
